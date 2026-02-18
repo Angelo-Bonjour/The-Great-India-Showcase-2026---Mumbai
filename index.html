@@ -204,7 +204,7 @@
  btnFullscreen.addEventListener('click', ()=>{ if(!isFS()) enterFS(); });
  document.addEventListener('fullscreenchange', ()=>{ btnFullscreen.style.display = isFS()? 'none' : 'grid'; });
  document.addEventListener('webkitfullscreenchange', ()=>{ btnFullscreen.style.display = isFS()? 'none' : 'grid'; });
- const DEFAULT_SHEET_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR9EzQVA4kCkKxyzpQ2S61wrHce8ohaH7v_QvgPzfLqNMkghG3O-_JGYQBVcUmE0-Y-vsKio3pnTeh5/pub?output=csv";
+ const DEFAULT_SHEET_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQHwMOGYrvHCsDcHU9QM5DqDWtLAVnNXmxFyKpvDyqJN3G6Byw9fir8RuiZbqJMfr2Dv9fcuI-N0REI/pub?gid=418045641&single=true&output=csv";
  const DRAW_COUNTDOWN_SEC=3, DRAW_PHASE_MS=5000, AUTO_REFRESH_MS=10000, BLINK_MS=1200;
  let participants=[], activePool=[], winners=[], luckyQueue=[];
  let autoTimer=null, drawing=false, moveTimer=null, idleShuffleTimer=null;
